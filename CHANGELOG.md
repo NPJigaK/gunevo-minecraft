@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.9.6-alpha.32] - 2026-11-30
+
+Minecraft 1.21.1／NeoForge 21.1.265／Java 21
+
+### Changed
+
+- ガンダム・シールド、ハイパー・ハンマー、Gマニューバを、ホットバー上の四角い枠に一列で表示します。チャット入力中も戦闘HUDを表示します。
+- ガンダム・シールドを構えている間は耐久バーが出ます。盾とハンマーは使ったときと再び使えるようになったときに光り、再使用待ちは灰色の覆いの減り方で分かります。
+- Gマニューバの充填率を枠内に表示し、満タンになると青い光が枠を一周します。使うまでは青い光が回り続けます。
+- GUI倍率を変えても、照準まわりのブースト・残弾・装填表示のドット感が揃うようにしました。
+
+### Fixed
+
+- ウィンドウの大きさや体力の変化でブーストと残弾の位置がずれたり、装填の円がブーストゲージと重なったりする問題を修正しました。
+
 ## [0.9.6-alpha.24] - 2026-11-30
 
 Minecraft 1.21.1／NeoForge 21.1.265／Java 21
@@ -227,6 +242,7 @@ Minecraft 1.21.1／NeoForge 21.1.265／Java 21
 
 - Minecraft 1.20.1／Forge 47.2.18／Java 17向けの初回α版JARを配布。
 
+[0.9.6-alpha.32]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.32
 [0.9.6-alpha.24]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.24
 [0.9.2-alpha.1]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.2-alpha.1
 [0.9.1-alpha.3]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.1-alpha.3
