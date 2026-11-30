@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.10.1-alpha.3] - 2026-11-30
+
+Minecraft 1.21.1／NeoForge 21.1.265／Java 21
+
+### Added
+
+- 通常ワールドのゲートから入れる試遊ディメンションを追加しました。装備を借りて、固定標的、ダメージが数字で出る案山子、反撃するゾンビやスケルトンで練習できます。
+- ビーム・ライフル、ハイパー・ハンマーの直撃と爆風、スーパー・ナパームの地表炎が、通常ワールドのMobにも当たるようになりました。
+
+### Changed
+
+- タイトル画面のBOT練習場ボタンを、ワールド内の試遊ゲートに置き換えました。NeoForge版には、案山子用のMmmMmmMmmMmmとMoonlight Libが必要になりました。
+- RX-78-2の防具とビーム・ライフルのアイコンを更新し、脚・足まわりの装甲の見た目を調整しました。
+- ライフルを持ったまま、手の届くボタン、ドア、チェスト、開通したゲートを右クリックで操作できます。
+- RX防具の説明欄に、部位ごとの技と一式でスーパー・ナパームを使う条件を表示します。
+
+### Fixed
+
+- 一人称で最初にスーパー・ナパームを使うと、引いたカメラに機体の投擲モーションが出ない問題を修正しました。
+
 ## [0.9.6-alpha.32] - 2026-11-30
 
 Minecraft 1.21.1／NeoForge 21.1.265／Java 21
@@ -242,6 +262,7 @@ Minecraft 1.21.1／NeoForge 21.1.265／Java 21
 
 - Minecraft 1.20.1／Forge 47.2.18／Java 17向けの初回α版JARを配布。
 
+[0.10.1-alpha.3]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.10.1-alpha.3
 [0.9.6-alpha.32]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.32
 [0.9.6-alpha.24]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.24
 [0.9.2-alpha.1]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.2-alpha.1
