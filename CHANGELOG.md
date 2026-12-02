@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.11.0-alpha.5] - 2026-12-03
+
+Minecraft 1.21.1／NeoForge 21.1.265／Java 21
+
+### Added
+
+- サザビーを追加しました。防具4部位とビーム・ショット・ライフルは作業台で作れます。試遊ディメンションでも装備を借りられます。
+- ビーム・ショット・ライフルでシールドを構えられます。防具に応じてホーミングブースト、ビーム・トマホーク、索敵が使えます。サザビー防具一式でGゲージが満タンになると、ファンネルを展開できます。
+
+### Changed
+
+- ガンダム・サザビーの防具を着けるほど、空中での方向転換や落下が原作に近づきます。ジャンプは短押しと長押しで高さを変えられます。
+- サザビーはホーミングブーストの追尾が終わったあとも、飛んでいた方向への勢いを引き継ぎます。降下中はホバリングで滞空を延ばせます。
+
 ## [0.10.1-alpha.3] - 2026-11-30
 
 Minecraft 1.21.1／NeoForge 21.1.265／Java 21
@@ -262,6 +276,7 @@ Minecraft 1.21.1／NeoForge 21.1.265／Java 21
 
 - Minecraft 1.20.1／Forge 47.2.18／Java 17向けの初回α版JARを配布。
 
+[0.11.0-alpha.5]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.11.0-alpha.5
 [0.10.1-alpha.3]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.10.1-alpha.3
 [0.9.6-alpha.32]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.32
 [0.9.6-alpha.24]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.24
