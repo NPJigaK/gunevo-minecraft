@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.11.1-alpha.5] - 2026-12-03
+
+Minecraft 1.21.1／NeoForge 21.1.265／Java 21
+
+### Changed
+
+- ガンダム・サザビーの防具を着けて走るとき、ジャンプを短く押しても長押ししても、連続ジャンプで前進の勢いを保ちやすくしました。
+- 両機体の防具の説明欄を見比べやすくしました。Shiftを押すと技のキーや、Gマニューバの解禁まであと何部位必要か、一式ならどこまで充填したかを確認できます。
+
+### Fixed
+
+- サザビーが一人称でファンネルを使うと、カメラが引いて機体全体の発動モーションが見えるようにしました。
+- ビーム・ショット・ライフルを一人称で構えて歩いたり走ったりすると、銃が余分に揺れる問題を修正しました。
+
 ## [0.11.0-alpha.5] - 2026-12-03
 
 Minecraft 1.21.1／NeoForge 21.1.265／Java 21
@@ -276,6 +290,7 @@ Minecraft 1.21.1／NeoForge 21.1.265／Java 21
 
 - Minecraft 1.20.1／Forge 47.2.18／Java 17向けの初回α版JARを配布。
 
+[0.11.1-alpha.5]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.11.1-alpha.5
 [0.11.0-alpha.5]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.11.0-alpha.5
 [0.10.1-alpha.3]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.10.1-alpha.3
 [0.9.6-alpha.32]: https://github.com/NPJigaK/gunevo-minecraft/releases/tag/v0.9.6-alpha.32
